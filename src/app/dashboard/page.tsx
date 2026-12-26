@@ -322,8 +322,8 @@ export default function DashboardPage() {
                   <strong className="text-[#0b1630]">
                     Saved Scenarios (Supabase):
                   </strong>{" "}
-                  Cloud persistence will be connected in Phase 7. Currently your
-                  latest validated workload is persisted locally in your browser.
+                  Save, rename, compare, and delete scenarios permanently in
+                  Supabase PostgreSQL.
                 </p>
               </div>
               <Link

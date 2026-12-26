@@ -132,12 +132,12 @@ export function AppShell({
       <div className="border-t border-white/10 p-4">
         <div className="rounded-xl border border-cyan-400/20 bg-[#132347]/80 p-3.5">
           <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-cyan-400 animate-pulse" />
-            <p className="text-xs font-semibold text-white">Sample Data Mode</p>
+            <span className="h-2 w-2 rounded-full bg-emerald-400" />
+            <p className="text-xs font-semibold text-white">ABES Cloud Live</p>
           </div>
           <p className="mt-1.5 text-[11px] leading-relaxed text-slate-300/90">
-            Pricing engine &amp; Supabase sync are paused until the official
-            ABES Cloud sheet is added.
+            Pricing, elasticity simulator, recommendation rules &amp; Supabase
+            PostgreSQL connected.
           </p>
         </div>
       </div>
@@ -189,9 +189,9 @@ export function AppShell({
           </div>
 
           <div className="flex items-center gap-2.5">
-            <span className="hidden items-center gap-1.5 rounded-full border border-cyan-200 bg-cyan-50 px-3 py-1 text-xs font-medium text-cyan-800 sm:inline-flex">
-              <span className="h-1.5 w-1.5 rounded-full bg-cyan-500" />
-              Sample Data
+            <span className="hidden items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-800 sm:inline-flex">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" />
+              Supabase Connected
             </span>
             <Link
               href="/configure"
@@ -208,8 +208,8 @@ export function AppShell({
         </main>
 
         <footer className="border-t border-slate-200/70 bg-white/60 px-4 py-4 text-center text-xs text-slate-500 sm:px-6 lg:px-8">
-          CloudWise · Cloud Hackathon 2026 UI Scaffold · Built with Next.js,
-          Tailwind CSS &amp; Recharts (Sample data only)
+          CloudWise · Cloud Hackathon 2026 · Built with Next.js, Tailwind CSS,
+          Recharts &amp; Supabase PostgreSQL
         </footer>
       </div>
     </div>

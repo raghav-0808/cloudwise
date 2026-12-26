@@ -172,6 +172,12 @@ export const RECOMMENDATION_CONFIG = {
 
 export const WORKLOAD_STORAGE_KEY = "cloudwise_active_workload_v1";
 
+export const HEALTH_CONFIG = {
+  service: "cloudwise",
+  problemNumber: 2,
+  defaultRollNo: "YOUR_ROLL_NUMBER",
+} as const;
+
 export const SERVICE_MODEL_PROFILES = {
   IaaS: {
     label: "IaaS (Infrastructure as a Service)",
